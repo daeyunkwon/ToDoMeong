@@ -1003,7 +1003,7 @@
 			repositoryURL = "https://github.com/realm/realm-swift";
 			requirement = {
 				kind = exactVersion;
-				version = 20.0.0;
+				version = 20.0.6;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
